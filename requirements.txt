@@ -1,0 +1,15 @@
+crewai==0.108.0
+crewai-tools==0.38.1
+langgraph==0.4.1
+langchain==0.3.25
+langchain-google-genai==2.1.4
+fastapi==0.115.12
+uvicorn==0.34.2
+streamlit==1.45.0
+yfinance==0.2.54
+duckduckgo-search==7.5.1
+pydantic==2.11.2
+mcp==1.9.0
+python-dotenv==1.1.0
+httpx>=0.23.0,<0.28.0
+redis==6.2.0
